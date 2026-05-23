@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Base con placa calentadora -->
+  <path d="M45 130 L155 130 L150 138 Q148 140 145 140 L55 140 Q52 140 50 138 Z"/>
+  
+  <!-- Placa calentadora (vista lateral) -->
+  <ellipse cx="95" cy="128" rx="30" ry="3"/>
+  
+  <!-- Jarra de perfil -->
+  <path d="M60 90 L60 128 Q60 130 63 130 L110 130 Q113 130 113 128 L113 90"/>
+  
+  <!-- Borde superior de la jarra -->
+  <ellipse cx="86.5" cy="90" rx="26.5" ry="4"/>
+  
+  <!-- Asa de la jarra (vista lateral) -->
+  <path d="M113 100 Q125 100 125 109 Q125 118 113 118"/>
+  
+  <!-- Líneas de la jarra -->
+  <line x1="70" y1="100" x2="78" y2="100"/>
+  <line x1="70" y1="110" x2="78" y2="110"/>
+  <line x1="70" y1="120" x2="78" y2="120"/>
+  
+  <!-- Soporte del filtro -->
+  <rect x="75" y="75" width="50" height="8" rx="2"/>
+  
+  <!-- Filtro cónico (vista lateral) -->
+  <path d="M80 75 L85 88 L98 88 L103 75"/>
+  <line x1="87" y1="75" x2="91" y2="88"/>
+  <line x1="92" y1="75" x2="96" y2="88"/>
+  
+  <!-- Gotas cayendo del filtro -->
+  <circle cx="91.5" cy="93" r="2"/>
+  <path d="M91.5 95 L91.5 98"/>
+  <circle cx="91.5" cy="100" r="1.5"/>
+  
+  <!-- Cuerpo principal de la máquina -->
+  <path d="M50 40 L50 110 Q50 113 53 113 L130 113 Q133 113 133 110 L133 40 Q133 37 130 37 L53 37 Q50 37 50 40"/>
+  
+  <!-- Depósito de agua (parte trasera, visto de perfil) -->
+  <path d="M35 30 L35 70 Q35 73 38 73 L50 73 L50 30 Z"/>
+  <ellipse cx="42.5" cy="30" rx="15" ry="3"/>
+  
+  <!-- Nivel de agua en depósito -->
+  <line x1="38" y1="42" x2="47" y2="42"/>
+  <line x1="38" y1="52" x2="47" y2="52"/>
+  <line x1="38" y1="62" x2="47" y2="62"/>
+  
+  <!-- Tubo interno ascendente -->
+  <line x1="42" y1="65" x2="42" y2="45"/>
+  
+  <!-- Tubo horizontal hacia el filtro -->
+  <path d="M42 45 Q42 40 50 40 L75 40 Q85 40 88 50"/>
+  
+  <!-- Cabeza de ducha (vista lateral) -->
+  <rect x="82" y="50" width="20" height="6" rx="2"/>
+  
+  <!-- Agua saliendo -->
+  <line x1="85" y1="56" x2="85" y2="62"/>
+  <line x1="90" y1="56" x2="90" y2="63"/>
+  <line x1="95" y1="56" x2="95" y2="62"/>
+  
+  <!-- Panel de control (vista lateral) -->
+  <rect x="100" y="50" width="25" height="20" rx="2"/>
+  <circle cx="112" cy="60" r="5"/>
+  
+  <!-- Interruptor -->
+  <rect x="105" y="75" width="15" height="8" rx="2"/>
+  <line x1="108" y1="79" x2="117" y2="79"/>
+  
+  <!-- Cable de alimentación -->
+  <path d="M133 95 Q145 95 150 100 L155 110" stroke-opacity="0.6"/>
+  
+  <!-- Vapor/calor de la placa -->
+  <path d="M70 125 Q73 122 76 125" stroke-opacity="0.4"/>
+  <path d="M82 125 Q85 122 88 125" stroke-opacity="0.4"/>
+  <path d="M94 125 Q97 122 100 125" stroke-opacity="0.4"/>
+  
+  <!-- Indicador de flujo de agua -->
+  <path d="M42 50 L39 53 M42 50 L45 53" stroke-opacity="0.5"/>
+</svg>

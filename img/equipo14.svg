@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Cuerpo principal -->
+  <rect x="50" y="30" width="100" height="100" rx="4"/>
+  
+  <!-- Depósito superior -->
+  <rect x="45" y="20" width="110" height="20" rx="3"/>
+  <ellipse cx="100" cy="20" rx="55" ry="4"/>
+  
+  <!-- Tapa -->
+  <rect x="70" y="12" width="60" height="10" rx="2"/>
+  
+  <!-- Panel de control -->
+  <rect x="60" y="40" width="80" height="35" rx="2"/>
+  
+  <!-- Pantalla de temperatura -->
+  <rect x="68" y="47" width="30" height="20" rx="1"/>
+  <text x="73" y="61" fill="#FFFFFF" font-size="10" font-family="monospace">95</text>
+  <text x="92" y="59" fill="#FFFFFF" font-size="6">°C</text>
+  
+  <!-- Botones -->
+  <circle cx="115" cy="50" r="8"/>
+  <text x="112" y="53" fill="#FFFFFF" font-size="6">▲</text>
+  
+  <circle cx="115" cy="67" r="8"/>
+  <text x="112" y="70" fill="#FFFFFF" font-size="6">▼</text>
+  
+  <!-- Grifo/dispensador -->
+  <rect x="85" y="85" width="30" height="12" rx="2"/>
+  <path d="M85 91 L75 91 Q70 91 70 96 L70 105"/>
+  
+  <!-- Gotas de agua -->
+  <path d="M70 108 L73 113 L67 113 Z"/>
+  <path d="M70 118 L72 122 L68 122 Z"/>
+  
+  <!-- Indicador LED -->
+  <circle cx="100" cy="47" r="3"/>
+  
+  <!-- Base -->
+  <rect x="45" y="125" width="110" height="8" rx="2"/>
+  
+  <!-- Línea de nivel de agua -->
+  <line x1="55" y1="30" x2="55" y2="50"/>
+  <line x1="145" y1="30" x2="145" y2="50"/>
+  <line x1="55" y1="40" x2="145" y2="40" stroke-opacity="0.5"/>
+</svg>

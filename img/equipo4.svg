@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Base con controles -->
+  <rect x="55" y="110" width="90" height="25" rx="3"/>
+  
+  <!-- Perilla principal -->
+  <circle cx="85" cy="123" r="10"/>
+  <line x1="85" y1="115" x2="85" y2="123"/>
+  
+  <!-- Botones -->
+  <rect x="110" y="118" width="12" height="8" rx="2"/>
+  <rect x="125" y="118" width="12" height="8" rx="2"/>
+  
+  <!-- Conexión vaso-base -->
+  <rect x="75" y="100" width="50" height="12" rx="2"/>
+  
+  <!-- Vaso de la licuadora -->
+  <path d="M70 40 L70 100 Q70 105 75 105 L125 105 Q130 105 130 100 L130 40"/>
+  
+  <!-- Asa del vaso -->
+  <path d="M130 55 Q145 55 145 70 Q145 85 130 85"/>
+  
+  <!-- Tapa -->
+  <rect x="68" y="32" width="64" height="10" rx="2"/>
+  <rect x="90" y="25" width="20" height="8" rx="2"/>
+  
+  <!-- Aspas -->
+  <path d="M85 95 L100 100 L115 95"/>
+  <path d="M100 100 L100 90"/>
+  
+  <!-- Líneas del vaso -->
+  <line x1="80" y1="55" x2="80" y2="85"/>
+  <line x1="120" y1="55" x2="120" y2="85"/>
+</svg>
